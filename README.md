@@ -32,6 +32,7 @@ Demo gif
 
 - Clone this repo
 - Run `npm install` and `npm start`
+- might need `export NODE_OPTIONS=--openssl-legacy-provider`
 - The application opens in `http://localhost:3000/` or any other available port
 
 ## To-do
